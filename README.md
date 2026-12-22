@@ -44,6 +44,29 @@ and maintenance systems to manufacturing plants. Outside of that I build
   in one binary, with an MCP server so AI agents can edit open documents
 - [rustune](https://github.com/dzulfikar08/rustune): a terminal music player
 
+### Writing
+
+Labs I build to test a design, written up with the numbers on
+[dzulfikar.com/articles](https://dzulfikar.com/articles/):
+
+- **[Sensor lab](https://dzulfikar.com/articles/series/sensor-lab/)**: a NestJS
+  and MongoDB ingest for battery-free sensors, measured; MQTT, RabbitMQ and
+  Kafka in front of the same code, and Kafka on into Flink
+  ([repo](https://github.com/dzulfikar08/nestjs-mongodb-sensor-lab))
+- **[OEE lab](https://dzulfikar.com/articles/series/oee-lab/)**: OEE for 200
+  simulated machines, then many plants, TLS, offline installs and failover
+  ([repo](https://github.com/dzulfikar08/oee-lab))
+- **[Grid control centre lab](https://dzulfikar.com/articles/series/grid-lab/)**:
+  a small EMS/ADMS-style control centre on Kubernetes, and what broke when I
+  measured it ([repo](https://github.com/dzulfikar08/control-centre-infra-lab))
+- **[Factory systems](https://dzulfikar.com/articles/series/manufacturing-it/)**:
+  how MES, ERP and a template for every site fit together
+- **[WinCC OA](https://dzulfikar.com/articles/series/winccoa/)**: presales
+  demos, ISA-101 screens and an OEE floor on Siemens WinCC OA
+- **[My first upstream QEMU patch](https://dzulfikar.com/articles/qemu-ctucan-first-upstream-patch/)**:
+  a CAN FD controller bug found while building an edge Linux device
+  ([repo](https://github.com/dzulfikar08/edge-yocto-lab))
+
 ### Work with
 
 **Industrial:** Modbus, OPC UA, Siemens S7, EtherNet/IP, MQTT, BACnet, DNP3 ·
